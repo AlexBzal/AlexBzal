@@ -1,21 +1,46 @@
-# Alex Barraza
+<h1 align="center">Hey, I'm Alex Barraza 👋</h1>
 
-AI and biomedical engineer in Bogotá, Colombia. I build machine learning systems and deploy LLM agents in Python, and I test what ships before it goes out.
+<p align="center">
+  <b>AI &amp; Biomedical Engineer</b> · Bogotá, Colombia
+</p>
 
-Currently a Forward Deployed AI Engineer at Seyo, where I deploy models and agents on the platform and run functional testing before each release.
+<p align="center">
+  <a href="https://www.linkedin.com/in/alex-barraza-aristizabal"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:alxbarraza29@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-## What I work with
+### 🧭 About me
 
-Python · SQL · FastAPI · Docker · AWS (SageMaker, Bedrock) · LLM agents (LangChain, LangGraph) · RAG · Scikit-learn · TensorFlow
+- 🔭 Forward Deployed AI Engineer at **Seyo**, deploying LLM agents and models in Python
+- 🧪 I run functional testing before every release
+- 🎓 Biomedical engineer from Universidad de los Andes
+- 🌎 Based in Bogotá, Colombia
 
-## Selected work
+### 🛠️ I code with
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+### 🚀 Selected work
 
 **jev-guard** — a Python engine with a FastAPI service, Docker packaging and an automated test suite. It started as a prototype and grew into a configurable tool.
 
-https://github.com/AlexBzal/jev-guard
+<a href="https://github.com/AlexBzal/jev-guard">github.com/AlexBzal/jev-guard</a>
 
 **MedVoice** — a clinical documentation platform that transcribes the consultation and generates structured clinical records, with per-physician data isolation. Private repository; happy to walk through it.
 
-## Background
+### 📊 GitHub stats
 
-B.S. Biomedical Engineering, Universidad de los Andes. Before moving into AI engineering I worked on data pipelines and machine learning for healthcare, and on biomaterials research.
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=AlexBzal&show_icons=true&hide_title=false&theme=tokyonight" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexBzal&layout=compact&theme=tokyonight" height="160" />
+</p>
