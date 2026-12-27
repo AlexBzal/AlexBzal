@@ -37,10 +37,3 @@
 <a href="https://github.com/AlexBzal/jev-guard">github.com/AlexBzal/jev-guard</a>
 
 **MedVoice** — a clinical documentation platform that transcribes the consultation and generates structured clinical records, with per-physician data isolation. Private repository; happy to walk through it.
-
-### 📊 GitHub stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=AlexBzal&show_icons=true&hide_title=false&theme=tokyonight" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexBzal&layout=compact&theme=tokyonight" height="160" />
-</p>
